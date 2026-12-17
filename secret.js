@@ -1,0 +1,12 @@
+export const NL = [
+  "120363419623813080",
+  "120363336532061504",
+  "120363412915516826",
+  "120363319247286527"
+];
+
+export const GI = [
+  "G3Yan8Uh3W0LmEUzkDnB7H",
+  "DW8AibnmLWN0cDKySQUDy6",
+  "EwcO88iVHhSL1O5sKQBuW4"
+];
